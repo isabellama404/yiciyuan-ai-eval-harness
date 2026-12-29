@@ -1,0 +1,10 @@
+.env
+*.env
+.venv/
+venv/
+__pycache__/
+pw_user_data/
+browser_profile/
+*.xlsx
+*.png
+!assets/*.png
